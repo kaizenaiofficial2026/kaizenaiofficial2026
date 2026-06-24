@@ -14,9 +14,9 @@
 
 ---
 
-### 改善 &nbsp;We are not an AI development company.
+### Continuous Improvement, Engineered.
 
-We're an **agentic AI consultancy and delivery studio**. *Kaizen* (改善) means **continuous improvement** — and that's the work: we find where your business is losing time, leads, or efficiency, then build the AI system that fixes it and train your team to run it.
+We're an **agentic AI consultancy and delivery studio**. *Kaizen* means **continuous improvement** — and that's the work: we find where your business is losing time, leads, or efficiency, then build the AI system that fixes it and train your team to run it.
 
 > **Workflow specialists first, AI specialists second.** Tool-agnostic. Industry-agnostic. Results-obsessed.
 
@@ -31,7 +31,8 @@ We see AI as an extra team member — handling repetitive work so your people ca
 | 💬 **AI Chat Agents** | 📞 **AI Voice Agents & Receptionists** |
 | 🎯 **Lead Qualification Automation** | 🛟 **Customer Support Automation** |
 | 📅 **Appointment & Booking Automation** | 📈 **CRM & Sales Automation** |
-| ⚙️ **Internal Workflow Automation** | ✨ **Custom AI Solutions** |
+| 🗄️ **CRM & ERP Solutions** | ⚙️ **Internal Workflow Automation** |
+| ✨ **Custom AI Solutions** | 🔌 **System & Tool Integrations** |
 
 ---
 
